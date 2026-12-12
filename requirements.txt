@@ -1,0 +1,4 @@
+requests>=2.31
+Pillow>=10
+pygame>=2.5
+python-dotenv>=1
